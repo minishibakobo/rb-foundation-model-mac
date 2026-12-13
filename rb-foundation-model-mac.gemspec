@@ -11,12 +11,12 @@ Gem::Specification.new do |spec|
   spec.summary = "Ruby binding for Apple's on-device Foundation Models framework (Apple Intelligence) on macOS"
   spec.description = "Calls Apple's on-device FoundationModels framework from Ruby on macOS / Apple Silicon: " \
     "one-shot generation, multi-turn sessions, and streaming responses. Built on top of swift_gem."
-  spec.homepage = "https://github.com/bash0C7/rb-foundation-model-mac"
+  spec.homepage = "https://github.com/minishibakobo/rb-foundation-model-mac"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/rb-foundation-model-mac"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/rb-foundation-model-mac"
 
   gemspec = File.basename(__FILE__)
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, err: IO::NULL) do |ls|

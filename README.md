@@ -14,7 +14,7 @@ Ruby binding for Apple's on-device [Foundation Models](https://developer.apple.c
 Install from source:
 
 ```bash
-git clone https://github.com/bash0C7/rb-foundation-model-mac.git
+git clone https://github.com/minishibakobo/rb-foundation-model-mac.git
 cd rb-foundation-model-mac
 bundle install
 bundle exec rake compile
